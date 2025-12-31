@@ -1,0 +1,8 @@
+{
+  "name": "NexusCore Discord Bot & Dashboard",
+  "description": "A high-performance Discord bot featuring an auto-welcome system, message/voice leveling, dynamic private voice channels, and a sleek management dashboard.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
